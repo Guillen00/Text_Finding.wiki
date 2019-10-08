@@ -8,4 +8,8 @@
 
 5. Como usuario quiero poder ordenar los archivos por su respectivo Nombre, Fecha de creación y Tamaño.
 
-6. Como usuario 
+6. Como usuario quiero eliminar archivos de la lista de archivos cargados.
+
+7.Como usuario quiero abrir los archivos directamente desde la aplicación para poder visualizarlo.
+
+8.Como usuario quiero que las búsquedas me muestren todas las instancias en las que aparece lo que busco en todos los documentos
