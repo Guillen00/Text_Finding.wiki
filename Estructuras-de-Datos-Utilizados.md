@@ -6,3 +6,4 @@ En el caso de la lista es una estructura de alta prioridad en el desarrollo del 
 
 **Patron de diseño**
 
+Por definir...
