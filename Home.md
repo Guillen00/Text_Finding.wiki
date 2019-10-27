@@ -15,8 +15,8 @@ Elaborado por:
 * Jose Leonardo Guillén Fernández 
 * 2019031688
 
-* Brayan Solano Fonseca
-* 2017239549
+* Juan Pablo Carrillo Salazar
+* 2019380111
 
 
 
