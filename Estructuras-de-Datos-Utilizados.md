@@ -4,6 +4,6 @@ En el caso de la lista es una estructura de alta prioridad en el desarrollo del 
 
 
 
-**Patron de diseño**
+**Patrón de diseño**
 
-Por definir...
+El patrón de diseño usado para la realización de este proyecto ha sido facade o fachada: la lógica de este patrón es crear una interfaz que permite relacionar todos los componentes del sistema, los cuales al ser un poco complejos y por lo general inentendibles por parte del usuario, no es necesario, ni seguro que este los visualice o tenga acceso a ellos, por ende se crea una interfaz que simplificara todas las funciones del sistema, para que el usuario pueda interaccionar con el de una manera simple y rápida y segura. En resumen este patrón simplifica el uso de sistemas complejos con tareas redundantes, ademas de ocultar al cliente la complejidad real del sistema y reduce el acoplamiento entre el subsistema y los clientes.
