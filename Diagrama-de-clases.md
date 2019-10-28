@@ -1,1 +1,1 @@
-.
+![diagrama 2 (1)](https://user-images.githubusercontent.com/47611671/67652604-40e1b100-f90b-11e9-8346-48d8435520b1.png)
